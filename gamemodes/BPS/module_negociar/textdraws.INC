@@ -1,0 +1,338 @@
+new Text:serverTradeText[7];
+new PlayerText:playerTradeText[19];
+
+stock CreateServerTradeTextdraws()
+{
+	serverTradeText[0] = TextDrawCreate(160.000000, 150.000000, "usebox");
+	TextDrawBackgroundColor(serverTradeText[0], 0);
+	TextDrawFont(serverTradeText[0], 1);
+	TextDrawLetterSize(serverTradeText[0], 0.500000, 28.000000);
+	TextDrawColor(serverTradeText[0], 0);
+	TextDrawSetOutline(serverTradeText[0], 0);
+	TextDrawSetProportional(serverTradeText[0], 1);
+	TextDrawSetShadow(serverTradeText[0], 1);
+	TextDrawUseBox(serverTradeText[0], 1);
+	TextDrawBoxColor(serverTradeText[0], 168430280);
+	TextDrawTextSize(serverTradeText[0], 472.000000, 5.000000);
+	TextDrawSetSelectable(serverTradeText[0], 0);
+
+	serverTradeText[1] = TextDrawCreate(163.000000, 169.000000, "usebox");
+	TextDrawBackgroundColor(serverTradeText[1], 0);
+	TextDrawFont(serverTradeText[1], 1);
+	TextDrawLetterSize(serverTradeText[1], 0.500000, 20.200000);
+	TextDrawColor(serverTradeText[1], 0);
+	TextDrawSetOutline(serverTradeText[1], 0);
+	TextDrawSetProportional(serverTradeText[1], 1);
+	TextDrawSetShadow(serverTradeText[1], 1);
+	TextDrawUseBox(serverTradeText[1], 1);
+	TextDrawBoxColor(serverTradeText[1], 505290495);
+	TextDrawTextSize(serverTradeText[1], 311.000000, 5.000000);
+	TextDrawSetSelectable(serverTradeText[1], 0);
+
+	serverTradeText[2] = TextDrawCreate(323.000000, 169.000000, "usebox");
+	TextDrawBackgroundColor(serverTradeText[2], 0);
+	TextDrawFont(serverTradeText[2], 1);
+	TextDrawLetterSize(serverTradeText[2], 0.500000, 20.200000);
+	TextDrawColor(serverTradeText[2], 0);
+	TextDrawSetOutline(serverTradeText[2], 0);
+	TextDrawSetProportional(serverTradeText[2], 1);
+	TextDrawSetShadow(serverTradeText[2], 1);
+	TextDrawUseBox(serverTradeText[2], 1);
+	TextDrawBoxColor(serverTradeText[2], 505290495);
+	TextDrawTextSize(serverTradeText[2], 470.000000, 5.000000);
+	TextDrawSetSelectable(serverTradeText[2], 0);
+
+	serverTradeText[3] = TextDrawCreate(163.000000, 357.000000, "+adicionar");
+	TextDrawBackgroundColor(serverTradeText[3], 0);
+	TextDrawFont(serverTradeText[3], 1);
+	TextDrawLetterSize(serverTradeText[3], 0.180000, 0.899999);
+	TextDrawColor(serverTradeText[3], -106);
+	TextDrawSetOutline(serverTradeText[3], 0);
+	TextDrawSetProportional(serverTradeText[3], 1);
+	TextDrawSetShadow(serverTradeText[3], 1);
+	TextDrawUseBox(serverTradeText[3], 1);
+	TextDrawBoxColor(serverTradeText[3], 505290495);
+	TextDrawTextSize(serverTradeText[3], 194.000000, 10.000000);
+	TextDrawSetSelectable(serverTradeText[3], 1);
+
+	serverTradeText[4] = TextDrawCreate(199.000000, 357.000000, "resetar");
+	TextDrawBackgroundColor(serverTradeText[4], 0);
+	TextDrawFont(serverTradeText[4], 1);
+	TextDrawLetterSize(serverTradeText[4], 0.180000, 0.899999);
+	TextDrawColor(serverTradeText[4], -106);
+	TextDrawSetOutline(serverTradeText[4], 0);
+	TextDrawSetProportional(serverTradeText[4], 1);
+	TextDrawSetShadow(serverTradeText[4], 1);
+	TextDrawUseBox(serverTradeText[4], 1);
+	TextDrawBoxColor(serverTradeText[4], 505290495);
+	TextDrawTextSize(serverTradeText[4], 221.000000, 10.000000);
+	TextDrawSetSelectable(serverTradeText[4], 1);
+
+	serverTradeText[5] = TextDrawCreate(463.000000, 153.000000, "X");
+	TextDrawBackgroundColor(serverTradeText[5], 0);
+	TextDrawFont(serverTradeText[5], 2);
+	TextDrawLetterSize(serverTradeText[5], 0.219999, 0.899999);
+	TextDrawColor(serverTradeText[5], -106);
+	TextDrawSetOutline(serverTradeText[5], 0);
+	TextDrawSetProportional(serverTradeText[5], 1);
+	TextDrawSetShadow(serverTradeText[5], 1);
+	TextDrawUseBox(serverTradeText[5], 1);
+	TextDrawBoxColor(serverTradeText[5], 505290495);
+	TextDrawTextSize(serverTradeText[5], 469.000000, 10.000000);
+	TextDrawSetSelectable(serverTradeText[5], 1);
+
+	serverTradeText[6] = TextDrawCreate(226.000000, 357.000000, "ajustar custo");
+	TextDrawBackgroundColor(serverTradeText[6], 0);
+	TextDrawFont(serverTradeText[6], 1);
+	TextDrawLetterSize(serverTradeText[6], 0.180000, 0.899999);
+	TextDrawColor(serverTradeText[6], -106);
+	TextDrawSetOutline(serverTradeText[6], 0);
+	TextDrawSetProportional(serverTradeText[6], 1);
+	TextDrawSetShadow(serverTradeText[6], 1);
+	TextDrawUseBox(serverTradeText[6], 1);
+	TextDrawBoxColor(serverTradeText[6], 505290495);
+	TextDrawTextSize(serverTradeText[6], 264.000000, 10.000000);
+	TextDrawSetSelectable(serverTradeText[6], 1);
+}
+
+stock CreatePlayerTradeTexts(playerid)
+{
+	playerTradeText[0] = CreatePlayerTextDraw(playerid,201.000000, 373.000000, "ld_dual:white");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[0], 255);
+	PlayerTextDrawFont(playerid,playerTradeText[0], 4);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[0], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[0], 336860415);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[0], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[0], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[0], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[0], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[0], 255);
+	PlayerTextDrawTextSize(playerid,playerTradeText[0], 70.000000, 20.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[0], 1);
+
+	playerTradeText[1] = CreatePlayerTextDraw(playerid,235.000000, 378.000000, "PRONTO");
+	PlayerTextDrawAlignment(playerid,playerTradeText[1], 2);
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[1], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[1], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[1], 0.209999, 1.099998);
+	PlayerTextDrawColor(playerid,playerTradeText[1], 842150655);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[1], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[1], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[1], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[1], 0);
+
+	playerTradeText[2] = CreatePlayerTextDraw(playerid,355.000000, 373.000000, "ld_dual:white");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[2], 255);
+	PlayerTextDrawFont(playerid,playerTradeText[2], 4);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[2], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[2], 505290495);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[2], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[2], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[2], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[2], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[2], 255);
+	PlayerTextDrawTextSize(playerid,playerTradeText[2], 70.000000, 20.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[2], 0);
+
+	playerTradeText[3] = CreatePlayerTextDraw(playerid,389.000000, 378.000000, "Adicionando...");
+	PlayerTextDrawAlignment(playerid,playerTradeText[3], 2);
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[3], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[3], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[3], 0.209999, 1.099998);
+	PlayerTextDrawColor(playerid,playerTradeText[3], -106);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[3], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[3], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[3], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[3], 0);
+
+	playerTradeText[4] = CreatePlayerTextDraw(playerid,391.000000, 364.000000, "dimmy_scarface");
+	PlayerTextDrawAlignment(playerid,playerTradeText[4], 2);
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[4], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[4], 2);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[4], 0.149998, 0.899999);
+	PlayerTextDrawColor(playerid,playerTradeText[4], -236);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[4], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[4], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[4], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[4], 0);
+
+	playerTradeText[5] = CreatePlayerTextDraw(playerid,164.000000, 170.000000, "model");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[5], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[5], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[5], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[5], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[5], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[5], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[5], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[5], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[5], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[5], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[5], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[5], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[5], 0);
+
+	playerTradeText[6] = CreatePlayerTextDraw(playerid,238.000000, 170.000000, "model");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[6], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[6], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[6], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[6], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[6], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[6], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[6], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[6], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[6], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[6], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[6], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[6], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[6], 0);
+
+	playerTradeText[7] = CreatePlayerTextDraw(playerid,164.000000, 261.000000, "model");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[7], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[7], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[7], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[7], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[7], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[7], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[7], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[7], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[7], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[7], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[7], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[7], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[7], 0);
+
+	playerTradeText[8] = CreatePlayerTextDraw(playerid,238.000000, 261.000000, "model");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[8], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[8], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[8], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[8], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[8], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[8], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[8], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[8], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[8], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[8], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[8], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[8], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[8], 0);
+
+	playerTradeText[9] = CreatePlayerTextDraw(playerid,324.000000, 170.000000, "pmodel");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[9], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[9], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[9], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[9], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[9], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[9], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[9], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[9], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[9], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[9], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[9], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[9], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[9], 0);
+
+	playerTradeText[10] = CreatePlayerTextDraw(playerid,398.000000, 170.000000, "pmodel");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[10], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[10], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[10], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[10], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[10], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[10], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[10], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[10], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[10], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[10], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[10], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[10], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[10], 0);
+
+	playerTradeText[11] = CreatePlayerTextDraw(playerid,324.000000, 261.000000, "pmodel");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[11], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[11], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[11], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[11], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[11], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[11], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[11], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[11], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[11], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[11], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[11], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[11], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[11], 0);
+
+	playerTradeText[12] = CreatePlayerTextDraw(playerid,398.000000, 261.000000, "pmodel");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[12], 336860415);
+	PlayerTextDrawFont(playerid,playerTradeText[12], 5);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[12], 0.500000, 1.000000);
+	PlayerTextDrawColor(playerid,playerTradeText[12], -1);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[12], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[12], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[12], 1);
+	PlayerTextDrawUseBox(playerid,playerTradeText[12], 1);
+	PlayerTextDrawBoxColor(playerid,playerTradeText[12], 0);
+	PlayerTextDrawTextSize(playerid,playerTradeText[12], 72.000000, 89.000000);
+	PlayerTextDrawSetPreviewModel(playerid, playerTradeText[12], 1272);
+	PlayerTextDrawSetPreviewRot(playerid, playerTradeText[12], -16.000000, 0.000000, -55.000000, 1.000000);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[12], 0);
+
+	playerTradeText[13] = CreatePlayerTextDraw(playerid,166.000000, 249.000000, "Item nome 1~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~Item nome 3");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[13], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[13], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[13], 0.149997, 0.919999);
+	PlayerTextDrawColor(playerid,playerTradeText[13], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[13], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[13], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[13], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[13], 0);
+
+	playerTradeText[14] = CreatePlayerTextDraw(playerid,240.000000, 249.000000, "Item nome 2~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~Item nome 4");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[14], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[14], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[14], 0.149997, 0.919999);
+	PlayerTextDrawColor(playerid,playerTradeText[14], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[14], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[14], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[14], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[14], 0);
+
+	playerTradeText[15] = CreatePlayerTextDraw(playerid,325.000000, 249.000000, "Item nome 1~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~Item nome 3");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[15], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[15], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[15], 0.149997, 0.919999);
+	PlayerTextDrawColor(playerid,playerTradeText[15], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[15], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[15], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[15], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[15], 0);
+
+	playerTradeText[16] = CreatePlayerTextDraw(playerid,400.000000, 249.000000, "Item nome 2~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~~n~Item nome 4");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[16], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[16], 1);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[16], 0.149997, 0.919999);
+	PlayerTextDrawColor(playerid,playerTradeText[16], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[16], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[16], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[16], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[16], 0);
+	
+	playerTradeText[17] = CreatePlayerTextDraw(playerid,161.000000, 158.000000, "$5.733.742 / Cash 1.453 / Ouros 2.521");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[17], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[17], 2);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[17], 0.149998, 0.899999);
+	PlayerTextDrawColor(playerid,playerTradeText[17], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[17], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[17], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[17], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[17], 0);
+
+	playerTradeText[18] = CreatePlayerTextDraw(playerid,321.000000, 158.000000, "$5.733.742 / Cash 1.453 / Ouros 2.521");
+	PlayerTextDrawBackgroundColor(playerid,playerTradeText[18], 0);
+	PlayerTextDrawFont(playerid,playerTradeText[18], 2);
+	PlayerTextDrawLetterSize(playerid,playerTradeText[18], 0.149998, 0.899999);
+	PlayerTextDrawColor(playerid,playerTradeText[18], -206);
+	PlayerTextDrawSetOutline(playerid,playerTradeText[18], 0);
+	PlayerTextDrawSetProportional(playerid,playerTradeText[18], 1);
+	PlayerTextDrawSetShadow(playerid,playerTradeText[18], 1);
+	PlayerTextDrawSetSelectable(playerid,playerTradeText[18], 0);
+}

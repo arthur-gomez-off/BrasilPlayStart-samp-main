@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS `player` (
+    `ID` INT AUTO_INCREMENT PRIMARY KEY,
+
+    `itens_0` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_1` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_2` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_3` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_4` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_5` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_6` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_7` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_8` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0',
+    `itens_9` VARCHAR(255) DEFAULT '0||0|0|0|0|0|0|0|0|0|0|0|0|0'
+);
+
+
+CREATE TABLE IF NOT EXISTS `agendatel` (
+    `id` INT AUTO_INCREMENT PRIMARY KEY,
+    `nome` VARCHAR(24) NOT NULL,
+    `tel_nome` VARCHAR(24) NOT NULL,
+    `tel_number` INT NOT NULL,
+    `tel_data` DATETIME DEFAULT CURRENT_TIMESTAMP
+);
